@@ -41,3 +41,7 @@ The pipeline was tested on a 30 s recording of two leg muscles, the rectus femor
 - **Activation ratio (TA / RF) between 5 s and 25 s: 0.84.** The TA activity was about 84 % of the RF activity.
 
 Each muscle is normalised between its own minimum and maximum, so these values describe relative activity, not absolute force. Normalising with a maximal voluntary contraction (MVC) recorded separately would be a more rigorous approach.
+
+## Real data
+
+`lire_signaux.py` reads Excel recordings (about 30 s, 8 leg muscles, 2148 Hz). The recordings are not included in this repository.
